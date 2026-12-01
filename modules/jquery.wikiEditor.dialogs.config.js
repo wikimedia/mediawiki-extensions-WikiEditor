@@ -323,11 +323,11 @@ module.exports = {
 						// opened last time
 						$dialog.removeData( 'dialogaction' );
 
-						if ( !$( this ).data( 'dialogkeypressset' ) ) {
-							$( this ).data( 'dialogkeypressset', true );
+						if ( !$( this ).data( 'dialogkeydownset' ) ) {
+							$( this ).data( 'dialogkeydownset', true );
 							// Execute the action associated with the first button
 							// when the user presses Enter
-							$dialog.on( 'keypress', ( e ) => {
+							$dialog.on( 'keydown', ( e ) => {
 								if ( ( e.keyCode || e.which ) === 13 ) {
 									triggerButtonClick( $dialog );
 									e.preventDefault();
@@ -569,12 +569,12 @@ module.exports = {
 						// Set focus
 						$( '#wikieditor-toolbar-file-target' ).trigger( 'focus' );
 
-						if ( !( $( this ).data( 'dialogkeypressset' ) ) ) {
-							$( this ).data( 'dialogkeypressset', true );
+						if ( !( $( this ).data( 'dialogkeydownset' ) ) ) {
+							$( this ).data( 'dialogkeydownset', true );
 							// Execute the action associated with the first button
 							// when the user presses Enter
 							const $dialog = $( this ).closest( '.ui-dialog' );
-							$dialog.on( 'keypress', ( e ) => {
+							$dialog.on( 'keydown', ( e ) => {
 								if ( e.which === 13 ) {
 									triggerButtonClick( $dialog );
 									e.preventDefault();
@@ -739,11 +739,11 @@ module.exports = {
 						// Do not memorize the focused button when the dialog was
 						// opened last time
 						$dialog.removeData( 'dialogaction' );
-						if ( !( $( this ).data( 'dialogkeypressset' ) ) ) {
-							$( this ).data( 'dialogkeypressset', true );
+						if ( !( $( this ).data( 'dialogkeydownset' ) ) ) {
+							$( this ).data( 'dialogkeydownset', true );
 							// Execute the action associated with the first button
 							// when the user presses Enter
-							$dialog.on( 'keypress', ( e ) => {
+							$dialog.on( 'keydown', ( e ) => {
 								if ( ( e.keyCode || e.which ) === 13 ) {
 									triggerButtonClick( $dialog );
 									e.preventDefault();
@@ -923,7 +923,7 @@ module.exports = {
 							$( this ).data( 'onetimeonlystuff', true );
 							// Execute the action associated with the first button
 							// when the user presses Enter
-							$dialog.on( 'keypress', ( e ) => {
+							$dialog.on( 'keydown', ( e ) => {
 								if ( ( e.keyCode || e.which ) === 13 ) {
 									triggerButtonClick( $dialog );
 									e.preventDefault();
@@ -937,7 +937,7 @@ module.exports = {
 						}
 						const $textarea = $( this ).data( 'context' ).$textarea;
 						$textarea
-							.on( 'keypress.srdialog', ( e ) => {
+							.on( 'keydown.srdialog', ( e ) => {
 								if ( e.which === 13 ) {
 									// Enter
 									triggerButtonClick( $textarea );
@@ -950,7 +950,7 @@ module.exports = {
 					},
 					close: function () {
 						$( this ).data( 'context' ).$textarea
-							.off( 'keypress.srdialog' );
+							.off( 'keydown.srdialog' );
 						$( this ).closest( '.ui-dialog' ).data( 'dialogaction', false );
 					}
 				}
