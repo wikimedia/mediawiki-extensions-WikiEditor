@@ -131,6 +131,8 @@
 	"wikieditor-toolbar-help-content-bold-example": "Bold text",
 	"wikieditor-toolbar-help-content-bolditalic-description": "Bold & italic",
 	"wikieditor-toolbar-help-content-bolditalic-example": "Bold & italic text",
+	"wikieditor-toolbar-help-content-nowiki-description": "No wiki formatting",
+	"wikieditor-toolbar-help-content-nowiki-example": "No [[wiki]] ''formatting''",
 	"wikieditor-toolbar-help-content-ilink-description": "Internal link",
 	"wikieditor-toolbar-help-content-ilink-example": "[[Page title]]\n[[Page title|Link label]]",
 	"wikieditor-toolbar-help-content-xlink-description": "External link",

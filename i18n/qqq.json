@@ -166,6 +166,8 @@
 	"wikieditor-toolbar-help-content-bold-example": "{{Identical|Bold text}}",
 	"wikieditor-toolbar-help-content-bolditalic-description": "Row header for help section.",
 	"wikieditor-toolbar-help-content-bolditalic-example": "Example text that will be bold and italic.",
+	"wikieditor-toolbar-help-content-nowiki-description": "Row header for help section.",
+	"wikieditor-toolbar-help-content-nowiki-example": "Example text with wiki formatting that is left unparsed due to the nowiki tags.",
 	"wikieditor-toolbar-help-content-ilink-description": "{{Identical|Internal link}}",
 	"wikieditor-toolbar-help-content-ilink-example": "{{doc-important|Please leave the line breaks in this message intact.}}\nSyntax example used in the help section \"link\" of the toolbar",
 	"wikieditor-toolbar-help-content-xlink-description": "{{Identical|External link}}",

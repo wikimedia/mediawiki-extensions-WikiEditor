@@ -515,6 +515,17 @@ const toolbarConfig = {
 							result: {
 								html: '<strong><em>' + mw.message( 'wikieditor-toolbar-help-content-bolditalic-example' ).parse() + '</em></strong>'
 							}
+						},
+						{
+							description: {
+								html: mw.message( 'wikieditor-toolbar-help-content-nowiki-description' ).parse()
+							},
+							syntax: {
+								html: mw.html.escape( '<nowiki>' ) + mw.message( 'wikieditor-toolbar-help-content-nowiki-example' ).escaped() + mw.html.escape( '</nowiki>' )
+							},
+							result: {
+								html: mw.message( 'wikieditor-toolbar-help-content-nowiki-example' ).plain()
+							}
 						}
 					]
 				},
