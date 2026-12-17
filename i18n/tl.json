@@ -142,5 +142,6 @@
 	"wikieditor-toolbar-help-content-file-syntax": "[[$1:Halimbawa.png|$2|$3]]",
 	"wikieditor-toolbar-help-content-signaturetimestamp-description": "Lagdang may tatak ng oras",
 	"wikieditor-toolbar-help-content-signature-description": "Lagda",
-	"wikieditor-toolbar-help-content-indent-description": "Iurong"
+	"wikieditor-toolbar-help-content-indent-description": "Iurong",
+	"wikieditor-realtimepreview-preview": "Paunang tingin"
 }
