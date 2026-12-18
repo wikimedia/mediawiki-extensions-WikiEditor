@@ -75,6 +75,8 @@
 	"wikieditor-toolbar-tool-ulist-example": "Listaelem",
 	"wikieditor-toolbar-tool-olist": "Számozott lista",
 	"wikieditor-toolbar-tool-olist-example": "Listaelem",
+	"wikieditor-toolbar-tool-code": "Számítógépes kód",
+	"wikieditor-toolbar-tool-code-example": "Számítógépes kód",
 	"wikieditor-toolbar-tool-nowiki": "wikiformázás kikapcsolása",
 	"wikieditor-toolbar-tool-nowiki-example": "ide írd a formázatlan szöveget",
 	"wikieditor-toolbar-tool-redirect": "Átirányítás",
