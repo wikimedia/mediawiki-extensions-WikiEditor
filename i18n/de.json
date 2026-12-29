@@ -144,6 +144,8 @@
 	"wikieditor-toolbar-help-content-bold-example": "Fetter Text",
 	"wikieditor-toolbar-help-content-bolditalic-description": "Fett & kursiv",
 	"wikieditor-toolbar-help-content-bolditalic-example": "Fetter & kursiver Text",
+	"wikieditor-toolbar-help-content-nowiki-description": "Keine Wikiformatierung",
+	"wikieditor-toolbar-help-content-nowiki-example": "Keine [[wiki]] ''Formatierung''",
 	"wikieditor-toolbar-help-content-ilink-description": "Interner Link",
 	"wikieditor-toolbar-help-content-ilink-example": "[[Seitentitel]]\n[[Seitentitel|Linkbezeichnung]]",
 	"wikieditor-toolbar-help-content-xlink-description": "Externer Link",
