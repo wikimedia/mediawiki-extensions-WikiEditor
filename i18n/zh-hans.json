@@ -156,6 +156,8 @@
 	"wikieditor-toolbar-help-content-bold-example": "粗体文字",
 	"wikieditor-toolbar-help-content-bolditalic-description": "粗斜体",
 	"wikieditor-toolbar-help-content-bolditalic-example": "粗斜体文字",
+	"wikieditor-toolbar-help-content-nowiki-description": "非wiki格式",
+	"wikieditor-toolbar-help-content-nowiki-example": "非[[wiki]]''格式''",
 	"wikieditor-toolbar-help-content-ilink-description": "内部链接",
 	"wikieditor-toolbar-help-content-ilink-example": "[[页面标题]]\n[[页面标题|链接标签]]",
 	"wikieditor-toolbar-help-content-xlink-description": "外部链接",

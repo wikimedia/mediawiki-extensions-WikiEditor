@@ -144,6 +144,8 @@
 	"wikieditor-toolbar-help-content-bold-example": "Qalın mətn",
 	"wikieditor-toolbar-help-content-bolditalic-description": "Qalın və kursiv",
 	"wikieditor-toolbar-help-content-bolditalic-example": "Qalın və kursiv mətn",
+	"wikieditor-toolbar-help-content-nowiki-description": "Viki formatlaşdırması olmasın",
+	"wikieditor-toolbar-help-content-nowiki-example": "[[wiki]] ''formatlaşdırması'' olmasın",
 	"wikieditor-toolbar-help-content-ilink-description": "Daxili keçid",
 	"wikieditor-toolbar-help-content-ilink-example": "[[Səhifənin adı]] \n[[Səhifənin adı|Keçidin adı]]",
 	"wikieditor-toolbar-help-content-xlink-description": "Xarici keçid",

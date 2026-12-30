@@ -134,6 +134,8 @@
 	"wikieditor-toolbar-help-content-bold-example": "Texto en grosa",
 	"wikieditor-toolbar-help-content-bolditalic-description": "Negra e cursiva",
 	"wikieditor-toolbar-help-content-bolditalic-example": "Texto en negra e cursiva",
+	"wikieditor-toolbar-help-content-nowiki-description": "Sen formato wiki",
+	"wikieditor-toolbar-help-content-nowiki-example": "Sen ''formato'' [[wiki]]",
 	"wikieditor-toolbar-help-content-ilink-description": "Ligazón interna",
 	"wikieditor-toolbar-help-content-ilink-example": "[[Título da páxina]]\n[[Título da páxina|Texto da ligazón]]",
 	"wikieditor-toolbar-help-content-xlink-description": "Ligazón externa",

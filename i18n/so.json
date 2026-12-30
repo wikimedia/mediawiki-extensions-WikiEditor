@@ -130,6 +130,8 @@
 	"wikieditor-toolbar-help-content-bold-example": "Qoraal geesinimo",
 	"wikieditor-toolbar-help-content-bolditalic-description": "Geesinimo & qalloocan",
 	"wikieditor-toolbar-help-content-bolditalic-example": "Qoraal geesinimo iyo qalloocan leh",
+	"wikieditor-toolbar-help-content-nowiki-description": "Ma jiro habayn wiki ah",
+	"wikieditor-toolbar-help-content-nowiki-example": "Ma jiro habayn [[wiki]] ah oo ''qoraal'' ah",
 	"wikieditor-toolbar-help-content-ilink-description": "Xiriir gudaha ah",
 	"wikieditor-toolbar-help-content-ilink-example": "[[Cinwaanka bogga]]\n[[Cinwaanka bogga|Calaamadda xiriirka]]",
 	"wikieditor-toolbar-help-content-xlink-description": "Xiriir dibadeed",

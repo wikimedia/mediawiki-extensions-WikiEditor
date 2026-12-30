@@ -149,6 +149,8 @@
 	"wikieditor-toolbar-help-content-bold-example": "Pogrubiony tekst",
 	"wikieditor-toolbar-help-content-bolditalic-description": "Wytłuszczona kursywa",
 	"wikieditor-toolbar-help-content-bolditalic-example": "Tekst tłustą, pochyłą czcionką",
+	"wikieditor-toolbar-help-content-nowiki-description": "Bez formatowania wiki",
+	"wikieditor-toolbar-help-content-nowiki-example": "Bez ''formatowania'' [[wiki]]",
 	"wikieditor-toolbar-help-content-ilink-description": "Link wewnętrzny",
 	"wikieditor-toolbar-help-content-ilink-example": "[[Tytuł strony]]\n[[Tytuł strony|Etykieta linku]]",
 	"wikieditor-toolbar-help-content-xlink-description": "Link zewnętrzny",

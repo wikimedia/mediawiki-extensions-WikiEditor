@@ -132,6 +132,8 @@
 	"wikieditor-toolbar-help-content-bold-example": "Fetten Text",
 	"wikieditor-toolbar-help-content-bolditalic-description": "Fett & kursiv",
 	"wikieditor-toolbar-help-content-bolditalic-example": "Fetten & kursiven Text",
+	"wikieditor-toolbar-help-content-nowiki-description": "Keng Wiki-Formatéierung",
+	"wikieditor-toolbar-help-content-nowiki-example": "Keng [[Wiki]]-''Formatéierung''",
 	"wikieditor-toolbar-help-content-ilink-description": "Interne Link",
 	"wikieditor-toolbar-help-content-ilink-example": "[[Säitentitel]]\n[[Säitentitel|Linketikett]]",
 	"wikieditor-toolbar-help-content-xlink-description": "Externe Link",

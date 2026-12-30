@@ -137,6 +137,8 @@
 	"wikieditor-toolbar-help-content-bold-example": "Chữ đậm",
 	"wikieditor-toolbar-help-content-bolditalic-description": "In đậm và in nghiêng",
 	"wikieditor-toolbar-help-content-bolditalic-example": "Văn bản đậm & xiên",
+	"wikieditor-toolbar-help-content-nowiki-description": "Không có định dạng wiki",
+	"wikieditor-toolbar-help-content-nowiki-example": "Không có ''định dạng'' [[wiki]]",
 	"wikieditor-toolbar-help-content-ilink-description": "Liên kết trong",
 	"wikieditor-toolbar-help-content-ilink-example": "[[Tiêu đề trang]]\n[[Tiêu đề trang|Nhãn liên kết]]",
 	"wikieditor-toolbar-help-content-xlink-description": "Liên kết ngoài",

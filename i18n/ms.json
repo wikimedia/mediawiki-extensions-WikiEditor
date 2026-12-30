@@ -141,6 +141,8 @@
 	"wikieditor-toolbar-help-content-bold-example": "Teks tebal",
 	"wikieditor-toolbar-help-content-bolditalic-description": "Tebal & condong",
 	"wikieditor-toolbar-help-content-bolditalic-example": "Teks tebal & condong",
+	"wikieditor-toolbar-help-content-nowiki-description": "Tiada pemformatan wiki",
+	"wikieditor-toolbar-help-content-nowiki-example": "Tiada ''pemformatan'' [[wiki]]",
 	"wikieditor-toolbar-help-content-ilink-description": "Pautan dalaman",
 	"wikieditor-toolbar-help-content-ilink-example": "[[Tajuk laman]]\n[[Tajuk laman|Label pautan]]",
 	"wikieditor-toolbar-help-content-xlink-description": "Pautan luar",
