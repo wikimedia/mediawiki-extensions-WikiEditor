@@ -151,6 +151,8 @@
 	"wikieditor-toolbar-help-content-bold-example": "Lihavoitu teksti",
 	"wikieditor-toolbar-help-content-bolditalic-description": "Lihavointi ja kursivointi",
 	"wikieditor-toolbar-help-content-bolditalic-example": "Lihavoitu ja kursivoitu teksti",
+	"wikieditor-toolbar-help-content-nowiki-description": "Ei wikimuotoilua",
+	"wikieditor-toolbar-help-content-nowiki-example": "Ei ''[[wiki]]muotoilua''",
 	"wikieditor-toolbar-help-content-ilink-description": "Sisäinen linkki",
 	"wikieditor-toolbar-help-content-ilink-example": "[[Sivun otsikko]]\n[[Sivun otsikko|Linkkiteksti]]",
 	"wikieditor-toolbar-help-content-xlink-description": "Ulkoinen linkki",
