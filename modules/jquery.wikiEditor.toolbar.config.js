@@ -524,7 +524,7 @@ const toolbarConfig = {
 								html: mw.html.escape( '<nowiki>' ) + mw.message( 'wikieditor-toolbar-help-content-nowiki-example' ).escaped() + mw.html.escape( '</nowiki>' )
 							},
 							result: {
-								html: mw.message( 'wikieditor-toolbar-help-content-nowiki-example' ).plain()
+								html: mw.message( 'wikieditor-toolbar-help-content-nowiki-example' ).escaped()
 							}
 						}
 					]
