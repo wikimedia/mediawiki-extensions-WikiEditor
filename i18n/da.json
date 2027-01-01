@@ -147,6 +147,8 @@
 	"wikieditor-toolbar-help-content-bold-example": "Fed tekst",
 	"wikieditor-toolbar-help-content-bolditalic-description": "Fed & kursiv",
 	"wikieditor-toolbar-help-content-bolditalic-example": "Fed & kursiv tekst",
+	"wikieditor-toolbar-help-content-nowiki-description": "Ingen wikiformatering",
+	"wikieditor-toolbar-help-content-nowiki-example": "Ingen [[wiki]] ''formatering''",
 	"wikieditor-toolbar-help-content-ilink-description": "Intern henvisning",
 	"wikieditor-toolbar-help-content-ilink-example": "[[Sidetitel]]\n[[Sidetitel|Linketiket]]",
 	"wikieditor-toolbar-help-content-xlink-description": "Ekstern henvisning",
